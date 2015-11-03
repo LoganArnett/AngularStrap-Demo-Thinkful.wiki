@@ -1,6 +1,6 @@
-### index.html for adding reviews
+#### index.html for adding reviews
 
-```
+``` html
 <!DOCTYPE html>
 <html lang="en" ng-app="angularStrAPP">
 <head>
@@ -22,8 +22,10 @@
   <section class="mainContent container-fluid">
     <div class="creation">
       <img src="https://gbatemp.net/data/avatars/l/353/353855.jpg?1410417526" alt="">
+     <!-- this is where we call our modal, using the data-template-url to call to the template we created -->
       <button type="button" class="btn btn-success" data-template-url="app/modal/template.html" bs-modal="modal">Create a New Review
       </button>
+     <!-- END modal button -->
     </div>
   </section>
 
@@ -37,8 +39,8 @@
 </html>
 ```
 
-### Modal Template: app/modal/template.html(Uses the MainCtrl as app also)
-```
+#### Modal Template: app/modal/template.html(Uses the MainCtrl as app also)
+``` html
 <div class="modal" tabindex="-1" role="dialog" aria-hidden="true">
   <div class="modal-dialog">
     <div class="modal-content">
@@ -67,7 +69,7 @@
 </div>
 ```
 
-### Modal Functionality in controller
+#### Modal Functionality in controller
 ``` javascript
 angular.module('angularStrAPP', ['ngAnimate','mgcrea.ngStrap'])
 
