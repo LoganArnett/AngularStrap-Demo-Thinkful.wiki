@@ -77,17 +77,8 @@ angular.module('angularStrAPP', ['ngAnimate','mgcrea.ngStrap'])
   var self = this;
   this.name = "AngularStrap"
 
-  // Modal Demo
-  this.modal = $modal({title: 'Hello', content: 'Whats Up?!', show: false});
-
-  this.showModal = function() {
-    self.modal.show()
-  };
-  // This is just a very generic modal that we can show programmatically with our showModal function
-  // END Modal Demo
-
   // Modal Template Demo
-  // Our empty array for now of reviews
+  // Our empty array of reviews
      this.panels = [];
 
   // we call this function in our template in order to add reviews to our Array when we submit the form
