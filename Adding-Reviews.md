@@ -73,7 +73,7 @@
 ``` javascript
 angular.module('angularStrAPP', ['ngAnimate','mgcrea.ngStrap'])
 
-.controller('MainCtrl', function($modal, $timeout, $alert){
+.controller('MainCtrl', function($modal){
   var self = this;
   this.name = "AngularStrap"
 
